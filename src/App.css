@@ -1,0 +1,63 @@
+
+.weather-page {
+  min-height: 100vh;
+  background-color: #f5f8fc;
+}
+
+.weather-card {
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.2s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+.weather-icon {
+  font-size: 45px;
+}
+
+.card-title {
+  color: #555;
+  font-weight: 600;
+}
+.directory-card {
+  border: 0;
+  border-radius: 1rem;
+  box-shadow: 0 0.25rem 1rem rgb(26 47 77 / 8%);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.directory-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1.5rem rgb(26 47 77 / 14%);
+}
+
+.product-image {
+  height: 220px;
+  object-fit: contain;
+  padding: 1rem;
+  background-color: #f8f9fa;
+}
+
+.user-card {
+  min-height: 260px;
+}
+
+.user-avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #f1f4f8;
+}
+
+.user-details a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.user-details a:hover {
+  text-decoration: underline;
+}
